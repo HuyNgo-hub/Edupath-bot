@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduPath AI | GenZ Career Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="circle-bg-1"></div>
+    <div class="circle-bg-2"></div>
+    
+    <div class="app-container">
+        <header>
+            <div class="brand">
+                <div class="logo-icon">🚀</div>
+                <div>
+                    <h1>EduPath<span>AI</span></h1>
+                    <div class="status"><span class="dot"></span> Đang online nè</div>
+                </div>
+            </div>
+        </header>
+
+        <main id="chat-window">
+            <div class="msg bot">
+                <div class="bubble">Hế lô! Mình là EduPath AI. Cậu đang muốn tìm "vibe" nghề nghiệp phù hợp với mình hay muốn soi thử ngành nào đang hot? ✨</div>
+            </div>
+        </main>
+
+        <div id="typing" class="typing" style="display: none;">
+            <span></span><span></span><span></span>
+        </div>
+
+        <section class="suggestions">
+            <button onclick="quickAction('Làm test tính cách 📝')">📝 Làm test</button>
+            <button onclick="quickAction('Ngành IT có gì vui? 💻')">💻 Ngành IT</button>
+            <button onclick="quickAction('Vibe Nghệ thuật 🎨')">🎨 Nghệ thuật</button>
+            <button onclick="quickAction('Kiếm nhiều tiền 💸')">💸 Ngành Hot</button>
+        </section>
+
+        <footer class="input-area">
+            <input type="text" id="user-input" placeholder="Hỏi tớ bất cứ điều gì..." autocomplete="off">
+            <button id="send-btn">
+                <svg viewBox="0 0 24 24"><path d="M2,21L23,12L2,3V10L17,12L2,14V21Z" /></svg>
+            </button>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
